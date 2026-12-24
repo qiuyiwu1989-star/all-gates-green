@@ -35,6 +35,7 @@ Recomputes the main numbers of Section 5 from `data/` and compares them with the
 | `data/06_audit.csv` | All 59 flagged claims with the value that contradicts them, type, severity, origin and decision: 46 accepted, 13 not |
 | `data/01` to `05`, `07` | Aggregate results behind the tables and figures: run logs, fault injection, script re-execution, novelty searches, repairs |
 | `data/08`, `data/09` | Refused attempts to run a script (Section 5.5) and detection after the engine was repaired (Section 5.6) |
+| `data/10` | The novelty step of R2 repeated once with the repaired search prompt (Section 5.6) |
 | `gates/before.py`, `gates/after.py` | The five gates whose defects the paper describes, condensed from the engine |
 | `example/toy_run.py` | The invented example used by the demo and the tests |
 | `analysis/` | The scripts used for the paper, for reading. They need the engine and its run records and do not run from this repository |

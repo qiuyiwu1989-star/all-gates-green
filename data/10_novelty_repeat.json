@@ -1,0 +1,69 @@
+{
+ "note": "Novelty step of R2 repeated once after the search prompt was repaired; all other artifacts unchanged. A search result names the category if its title or address contains a Chinese or English word for rubber, latex, bark or tapping.",
+ "before": {
+  "queries": 152,
+  "queries_naming_category": 72,
+  "pages": 265,
+  "pages_naming_category": 30,
+  "concepts_with_category_page": 16,
+  "new_principle_without_category_query": 27,
+  "new_principle_with_category_page": 11,
+  "levels": {
+   "new principle": 53,
+   "improvement": 7,
+   "new combination": 6
+  }
+ },
+ "after": {
+  "queries": 152,
+  "queries_naming_category": 152,
+  "pages": 306,
+  "pages_naming_category": 140,
+  "concepts_with_category_page": 59,
+  "new_principle_without_category_query": 0,
+  "new_principle_with_category_page": 33,
+  "levels": {
+   "new principle": 45,
+   "improvement": 11,
+   "new combination": 8,
+   "known": 2
+  }
+ },
+ "concepts": 66,
+ "changed_level": 19,
+ "lost_new_principle": [
+  "X03",
+  "N08",
+  "S02",
+  "N09",
+  "S12",
+  "X05",
+  "N10",
+  "N11",
+  "X08",
+  "S03",
+  "X16",
+  "N04",
+  "S08"
+ ],
+ "gained_new_principle": [
+  "X09",
+  "N14",
+  "X15",
+  "Q09",
+  "N05"
+ ],
+ "selected": [
+  "T01",
+  "T04",
+  "T02",
+  "S09",
+  "Q01",
+  "T16",
+  "T07",
+  "S03"
+ ],
+ "selected_changed": [
+  "S03"
+ ]
+}
