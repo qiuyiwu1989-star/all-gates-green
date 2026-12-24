@@ -1,0 +1,46 @@
+{
+ "R1": {
+  "proposed": 26,
+  "accepted": 20,
+  "major": 10,
+  "upstream": 7,
+  "types": {
+   "contradiction": 4,
+   "overstated source": 4,
+   "count": 4,
+   "ranking": 3,
+   "arithmetic": 3,
+   "wrong binding": 2
+  }
+ },
+ "R2": {
+  "proposed": 33,
+  "accepted": 26,
+  "major": 7,
+  "upstream": 7,
+  "types": {
+   "count": 7,
+   "contradiction": 5,
+   "arithmetic": 5,
+   "ranking": 2,
+   "unit": 2,
+   "wrong comparison": 2,
+   "overstated source": 2,
+   "wrong binding": 1
+  }
+ },
+ "all": {
+  "accepted": 46,
+  "major": 17,
+  "types": {
+   "count": 11,
+   "contradiction": 9,
+   "arithmetic": 8,
+   "overstated source": 6,
+   "ranking": 5,
+   "wrong binding": 3,
+   "unit": 2,
+   "wrong comparison": 2
+  }
+ }
+}

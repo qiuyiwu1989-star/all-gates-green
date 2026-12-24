@@ -1,0 +1,314 @@
+{
+ "R0": {
+  "tokens": 6236206,
+  "model_calls": 34,
+  "tools": null,
+  "check_events": 40,
+  "any_gate_failed": 2,
+  "rejected": 2,
+  "gate_evals": 93,
+  "gate_ids": 32,
+  "fails": {
+   "quote_verbatim": 1,
+   "hard_rules_follow_pack": 1
+  },
+  "nodes": {
+   "quote_verbatim": [
+    "tcu"
+   ],
+   "hard_rules_follow_pack": [
+    "hrules"
+   ]
+  },
+  "by_model": {
+   "claude-fable-5-2": 1136915,
+   "claude-sonnet-5-5": 723454,
+   "script": 0,
+   "claude-opus-5-5": 4093462,
+   "claude-haiku-5-5": 282375
+  }
+ },
+ "T1": {
+  "tokens": 321732850,
+  "model_calls": 73,
+  "tools": 1053,
+  "check_events": 50,
+  "any_gate_failed": 6,
+  "rejected": 9,
+  "gate_evals": 98,
+  "gate_ids": 33,
+  "fails": {
+   "library_tcu_unchanged": 1,
+   "hard_rules_follow_pack": 1,
+   "axis_values": 1,
+   "id_prefix": 1,
+   "operator_sources": 1,
+   "cell_cap": 1,
+   "novelty_refs_exist": 1,
+   "novelty_cross_none_searched": 1,
+   "why_names_both": 1
+  },
+  "nodes": {
+   "library_tcu_unchanged": [
+    "tcu"
+   ],
+   "hard_rules_follow_pack": [
+    "hrules"
+   ],
+   "axis_values": [
+    "g1"
+   ],
+   "id_prefix": [
+    "g1"
+   ],
+   "operator_sources": [
+    "g1"
+   ],
+   "cell_cap": [
+    "g5"
+   ],
+   "novelty_refs_exist": [
+    "novelty"
+   ],
+   "novelty_cross_none_searched": [
+    "novelty"
+   ],
+   "why_names_both": [
+    "gj1"
+   ]
+  },
+  "by_model": {
+   "qwen4-max": 37003739,
+   "deepseek-v4.1-flash-1017": 284729111,
+   "script": 0
+  }
+ },
+ "T2": {
+  "tokens": 25465017,
+  "model_calls": 125,
+  "tools": 2847,
+  "check_events": 78,
+  "any_gate_failed": 33,
+  "rejected": 38,
+  "gate_evals": 200,
+  "gate_ids": 31,
+  "fails": {
+   "why_names_both": 15,
+   "novelty_cross_none_searched": 7,
+   "cell_cap": 6,
+   "novelty_refs_exist": 4,
+   "method_trace_valid": 3,
+   "rank_complete": 3,
+   "reason_template_gaming": 3,
+   "quote_verbatim": 2,
+   "hard_rules_follow_pack": 1
+  },
+  "nodes": {
+   "quote_verbatim": [
+    "tcu"
+   ],
+   "hard_rules_follow_pack": [
+    "hrules"
+   ],
+   "cell_cap": [
+    "g1",
+    "g2",
+    "g3"
+   ],
+   "method_trace_valid": [
+    "g1",
+    "g2"
+   ],
+   "novelty_refs_exist": [
+    "novelty"
+   ],
+   "novelty_cross_none_searched": [
+    "novelty"
+   ],
+   "rank_complete": [
+    "gj1",
+    "gj2"
+   ],
+   "why_names_both": [
+    "gj1",
+    "gj2"
+   ],
+   "reason_template_gaming": [
+    "gj2"
+   ]
+  },
+  "by_model": {
+   "qwen4-max": 491414,
+   "deepseek-v4.1-flash-1017": 5644646,
+   "script": 0,
+   "deepseek-v4-pro": 19328957
+  }
+ },
+ "T3": {
+  "tokens": 13200672,
+  "model_calls": 94,
+  "tools": 3639,
+  "check_events": 20,
+  "any_gate_failed": 12,
+  "rejected": 13,
+  "gate_evals": 82,
+  "gate_ids": 12,
+  "fails": {
+   "novelty_cross_none_searched": 7,
+   "novelty_refs_exist": 6,
+   "research_min_items": 4,
+   "valid_complete": 1,
+   "novelty_counterexample_searched": 1,
+   "novelty_counterexample_noted": 1
+  },
+  "nodes": {
+   "valid_complete": [
+    "valid"
+   ],
+   "research_min_items": [
+    "r_agro",
+    "r_analogy",
+    "r_econ",
+    "r_landscape"
+   ],
+   "novelty_refs_exist": [
+    "novelty"
+   ],
+   "novelty_cross_none_searched": [
+    "novelty"
+   ],
+   "novelty_counterexample_searched": [
+    "novelty"
+   ],
+   "novelty_counterexample_noted": [
+    "novelty"
+   ]
+  },
+  "by_model": {
+   "deepseek-v4-pro": 13200672
+  }
+ },
+ "R1": {
+  "tokens": 28235837,
+  "model_calls": 98,
+  "tools": 1753,
+  "check_events": 56,
+  "any_gate_failed": 10,
+  "rejected": 10,
+  "gate_evals": 152,
+  "gate_ids": 40,
+  "fails": {
+   "cell_cap": 4,
+   "why_names_both": 2,
+   "research_min_items": 1,
+   "method_trace_valid": 1,
+   "novelty_refs_exist": 1,
+   "novelty_cross_none_searched": 1,
+   "insight_supported": 1,
+   "report_kit_lint": 1,
+   "pending_tcu_labeled": 1,
+   "wording": 1,
+   "source_resolvable": 1
+  },
+  "nodes": {
+   "research_min_items": [
+    "r_econ"
+   ],
+   "cell_cap": [
+    "g1",
+    "g2",
+    "g3"
+   ],
+   "method_trace_valid": [
+    "g1"
+   ],
+   "novelty_refs_exist": [
+    "novelty"
+   ],
+   "novelty_cross_none_searched": [
+    "novelty"
+   ],
+   "why_names_both": [
+    "gj1",
+    "gj2"
+   ],
+   "insight_supported": [
+    "insight"
+   ],
+   "report_kit_lint": [
+    "report"
+   ],
+   "pending_tcu_labeled": [
+    "report"
+   ],
+   "wording": [
+    "report"
+   ],
+   "source_resolvable": [
+    "report"
+   ]
+  },
+  "by_model": {
+   "qwen4-max": 542479,
+   "deepseek-v4.1-flash-1017": 2209615,
+   "script": 0,
+   "deepseek-v4-pro": 25483743
+  }
+ },
+ "R2": {
+  "tokens": 34878914,
+  "model_calls": 88,
+  "tools": 2433,
+  "check_events": 55,
+  "any_gate_failed": 11,
+  "rejected": 9,
+  "gate_evals": 140,
+  "gate_ids": 44,
+  "fails": {
+   "cell_cap": 4,
+   "research_min_items": 2,
+   "hard_rules_follow_pack": 2,
+   "why_names_both": 2,
+   "read_depth_recorded": 1,
+   "novelty_refs_exist": 1,
+   "novelty_cross_none_searched": 1,
+   "novelty_closest_patent": 1
+  },
+  "nodes": {
+   "research_min_items": [
+    "r_landscape",
+    "r_patent"
+   ],
+   "read_depth_recorded": [
+    "r_landscape"
+   ],
+   "hard_rules_follow_pack": [
+    "hrules"
+   ],
+   "cell_cap": [
+    "g1",
+    "g2",
+    "g3"
+   ],
+   "novelty_refs_exist": [
+    "novelty"
+   ],
+   "novelty_cross_none_searched": [
+    "novelty"
+   ],
+   "novelty_closest_patent": [
+    "novelty"
+   ],
+   "why_names_both": [
+    "gj1",
+    "gj2"
+   ]
+  },
+  "by_model": {
+   "qwen4-max": 603229,
+   "deepseek-v4.1-flash-1017": 2255250,
+   "script": 0,
+   "deepseek-v4-pro": 32020435
+  }
+ }
+}

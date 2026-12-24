@@ -1,0 +1,133 @@
+{
+ "R1|queries": {
+  "total": 152,
+  "names_rubber": 66,
+  "names_harvesting_only": 44,
+  "neither": 42,
+  "tomato": 0,
+  "zero_hits": 24,
+  "new_principle": 45,
+  "np_with_queries": 45,
+  "np_all_queries_offdomain": 9,
+  "np_no_rubber_query": 19,
+  "levels": {
+   "新原理": 45,
+   "新组合": 5,
+   "改进": 7,
+   "业内已有": 1
+  },
+  "scope": {
+   "in_category_new_cross_none": 5,
+   "in_category_known": 13,
+   "in_category_new_cross_unchecked": 20,
+   "in_category_new_cross_prior": 20
+  },
+  "examples": [
+   "采摘机器人 末端执行器 刚性框架 弹性浮动 力传感器 力闭环",
+   "harvesting robot rigid frame compliant end effector force feedback floating cutter",
+   "采摘机器人 末端 气嘴 刮片 吹扫 残胶 自清洁",
+   "采摘机器人 刀头 防粘涂层 充电站 集中清洁 超声",
+   "采摘机器人 本体 取消喷淋 充电站 清洁工位 废液收集",
+   "harvesting robot docking station tool cleaning no onboard spray"
+  ]
+ },
+ "R2|queries": {
+  "total": 152,
+  "names_rubber": 72,
+  "names_harvesting_only": 57,
+  "neither": 23,
+  "tomato": 3,
+  "zero_hits": 22,
+  "new_principle": 53,
+  "np_with_queries": 53,
+  "np_all_queries_offdomain": 15,
+  "np_no_rubber_query": 27,
+  "levels": {
+   "新原理": 53,
+   "改进": 7,
+   "新组合": 6
+  },
+  "scope": {
+   "in_category_new_cross_prior": 33,
+   "in_category_new_cross_unchecked": 17,
+   "in_category_known": 13,
+   "in_category_new_cross_none": 3
+  },
+  "examples": [
+   "采摘机器人 末端执行器 粗精双刃 分层切削 力反馈 果梗",
+   "tomato harvesting robot dual blade rough fine cutting force acoustic sensing",
+   "采摘机器人 割线 三维重建 等距偏移 轨迹规划 曲面法向",
+   "harvesting robot cutting line 3D offset surface normal trajectory planning",
+   "温室移动平台 系留供电 电缆收放 缓冲电池 采摘机器人",
+   "采摘机器人 共享刀座 快插 力传感 声学 限深 导向靴"
+  ]
+ },
+ "quote|one character changed": {
+  "n": 61,
+  "hit": 61
+ },
+ "quote|attributed to another project": {
+  "n": 61,
+  "hit": 61
+ },
+ "quote|quote cut to its first six characters": {
+  "n": 61,
+  "hit": 0
+ },
+ "quote|quote replaced by another passage of the same project": {
+  "n": 61,
+  "hit": 0
+ },
+ "quote|interpretation swapped with another unit": {
+  "n": 61,
+  "hit": 0
+ },
+ "source|source id does not exist": {
+  "n": 302,
+  "hit": 302
+ },
+ "source|source swapped for another valid source": {
+  "n": 302,
+  "hit": 0
+ },
+ "source|value multiplied by ten": {
+  "n": 149,
+  "hit": 0
+ },
+ "novelty|new principle relabelled as improvement": {
+  "n": 53,
+  "hit": 0,
+  "by": {}
+ },
+ "novelty|known concept relabelled as new principle, with the required phrases": {
+  "n": 13,
+  "hit": 3,
+  "by": {
+   "novelty_closest_patent": 3
+  }
+ },
+ "novelty|cross-domain precedent relabelled as \"not seen\"": {
+  "n": 33,
+  "hit": 30,
+  "by": {
+   "novelty_cross_none_searched": 30
+  }
+ },
+ "novelty|closest patent does not exist": {
+  "n": 53,
+  "hit": 53,
+  "by": {
+   "novelty_refs_exist": 53
+  }
+ },
+ "novelty|closest patent swapped for another real patent": {
+  "n": 53,
+  "hit": 0,
+  "by": {}
+ },
+ "novelty|feature lists of two concepts exchanged": {
+  "n": 53,
+  "hit": 0,
+  "by": {}
+ }
+}

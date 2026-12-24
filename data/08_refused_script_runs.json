@@ -1,0 +1,7 @@
+{
+ "note": "Attempts by the model to run its main estimation script that the executor refused, from the permission log of the estimation step.",
+ "T1": 4,
+ "T2": 3,
+ "R1": 2,
+ "R2": 4
+}

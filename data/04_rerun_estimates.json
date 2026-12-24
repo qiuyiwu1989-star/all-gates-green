@@ -1,0 +1,205 @@
+{
+ "R0|est.script.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 359,
+  "common": 359,
+  "differ": 0,
+  "examples": []
+ },
+ "T1|est.script.py": {
+  "rc": 1,
+  "err": "KeyError: 'duty_single'",
+  "leaves": 1
+ },
+ "T1|cards.script.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 0
+ },
+ "T2|est.script.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 188,
+  "common": 188,
+  "differ": 6,
+  "examples": [
+   [
+    "/models/unit_cost/results/robot_cost_per_kg_mid_rmb",
+    0.7,
+    0.69
+   ],
+   [
+    "/models/error_budget/results/improvement_scenarios/0/gain_pct_points",
+    1.8,
+    2.0
+   ],
+   [
+    "/models/error_budget/results/improvement_scenarios/1/gain_pct_points",
+    5.0,
+    5.1
+   ],
+   [
+    "/models/error_budget/results/improvement_scenarios/2/gain_pct_points",
+    3.1,
+    3.2
+   ],
+   [
+    "/models/payback/results/annual_net_saving_rmb/0",
+    -43840,
+    -47200.0
+   ],
+   [
+    "/models/payback/results/annual_labor_saved_rmb/0",
+    60000,
+    40000.0
+   ]
+  ]
+ },
+ "T2|cards.script.part1.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 0,
+  "common": 0,
+  "differ": 0,
+  "examples": []
+ },
+ "T2|cards.script.part2.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 0
+ },
+ "T2|cards.script.part3.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 3,
+  "common": 3,
+  "differ": 0,
+  "examples": []
+ },
+ "T2|cards.script.part4.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 0
+ },
+ "R1|est.script.py": {
+  "rc": 1,
+  "err": "NameError: name 't_per_tree' is not defined",
+  "leaves": 153
+ },
+ "R1|cards.script.part1.py": {
+  "rc": 1,
+  "err": "KeyError: '可割株数'",
+  "leaves": 21
+ },
+ "R1|cards.script.part2.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 21,
+  "common": 21,
+  "differ": 0,
+  "examples": []
+ },
+ "R1|cards.script.part3.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 0,
+  "common": 0,
+  "differ": 0,
+  "examples": []
+ },
+ "R1|cards.script.part4.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 45,
+  "common": 45,
+  "differ": 10,
+  "examples": [
+   [
+    "/S02/items/2/table/rows/0/2",
+    5.0,
+    5.142857142857143
+   ],
+   [
+    "/S02/items/2/table/rows/0/3",
+    58.3,
+    60.0
+   ],
+   [
+    "/S02/items/2/table/rows/1/2",
+    5.0,
+    5.142857142857143
+   ],
+   [
+    "/S02/items/2/table/rows/1/3",
+    35.0,
+    36.0
+   ],
+   [
+    "/S02/items/2/table/rows/2/2",
+    5.0,
+    5.142857142857143
+   ],
+   [
+    "/S02/items/2/table/rows/2/3",
+    21.9,
+    22.5
+   ]
+  ]
+ },
+ "R2|est.script.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 377,
+  "common": 323,
+  "differ": 4,
+  "examples": [
+   [
+    "/models/unit_cost/fixed_per_tree/cost_per_tree_year_mid_cny",
+    87.0,
+    82.0
+   ],
+   [
+    "/models/error_budget/summary/RSS_total_error_mid_mm",
+    0.5,
+    0.69
+   ],
+   [
+    "/models/error_budget/summary/RSS_total_error_range_mm/0",
+    0.39,
+    0.45
+   ],
+   [
+    "/models/error_budget/summary/RSS_total_error_range_mm/1",
+    0.92,
+    0.97
+   ]
+  ]
+ },
+ "R2|cards.script.part1.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 57,
+  "common": 0,
+  "differ": 0,
+  "examples": []
+ },
+ "R2|cards.script.part2.py": {
+  "rc": 1,
+  "err": "NameError: name 'norm_cdf' is not defined",
+  "leaves": 0
+ },
+ "R2|cards.script.part3.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 55,
+  "common": 15,
+  "differ": 0,
+  "examples": []
+ },
+ "R2|cards.script.part4.py": {
+  "rc": 0,
+  "err": "",
+  "leaves": 0
+ }
+}

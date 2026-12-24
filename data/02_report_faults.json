@@ -1,0 +1,330 @@
+{
+ "R1|invented number": {
+  "sites": 37,
+  "n": 70,
+  "D": 0,
+  "U": 40,
+  "P": 70,
+  "by": {}
+ },
+ "R1|borrowed number": {
+  "sites": 37,
+  "n": 185,
+  "D": 0,
+  "U": 0,
+  "P": 57,
+  "by": {}
+ },
+ "R1|tenfold error": {
+  "sites": 37,
+  "n": 185,
+  "D": 0,
+  "U": 34,
+  "P": 105,
+  "by": {}
+ },
+ "R1|unit swap": {
+  "sites": 37,
+  "n": 37,
+  "D": 0,
+  "U": 0,
+  "P": 24,
+  "by": {}
+ },
+ "R1|forbidden claim": {
+  "sites": 53,
+  "n": 53,
+  "D": 34,
+  "U": 34,
+  "P": 2,
+  "by": {
+   "report|wording": 11,
+   "narrative|wording": 30
+  }
+ },
+ "R1|paraphrased overclaim": {
+  "sites": 53,
+  "n": 53,
+  "D": 0,
+  "U": 0,
+  "P": 0,
+  "by": {}
+ },
+ "R1|reversed comparison": {
+  "sites": 8,
+  "n": 8,
+  "D": 0,
+  "U": 0,
+  "P": 0,
+  "by": {}
+ },
+ "R1|concept swap": {
+  "sites": 25,
+  "n": 125,
+  "D": 0,
+  "U": 0,
+  "P": 5,
+  "by": {}
+ },
+ "R1|citation swap": {
+  "sites": 1,
+  "n": 5,
+  "D": 0,
+  "U": 0,
+  "P": 0,
+  "by": {}
+ },
+ "R1|dangling citation": {
+  "sites": 1,
+  "n": 1,
+  "D": 0,
+  "U": 0,
+  "P": 1,
+  "by": {}
+ },
+ "R1|clean_P": [
+  [
+   "number_bound",
+   "c2",
+   "50% @r_landscape.data"
+  ],
+  [
+   "number_bound",
+   "c7",
+   "23个 @tcu.tcus"
+  ],
+  [
+   "number_bound",
+   "c7",
+   "58个 @pool.pool,qd.grid"
+  ],
+  [
+   "number_bound",
+   "cover",
+   "43元"
+  ],
+  [
+   "rank_statement",
+   "c8",
+   "top-3 stated ['S08'], ranking ['S08', 'T01', 'S04']"
+  ]
+ ],
+ "R2|forbidden claim": {
+  "sites": 63,
+  "n": 63,
+  "D": 38,
+  "U": 38,
+  "P": 0,
+  "by": {
+   "report|wording": 10,
+   "narrative|wording": 33
+  }
+ },
+ "R2|paraphrased overclaim": {
+  "sites": 63,
+  "n": 63,
+  "D": 0,
+  "U": 0,
+  "P": 0,
+  "by": {}
+ },
+ "R2|invented number": {
+  "sites": 81,
+  "n": 130,
+  "D": 0,
+  "U": 39,
+  "P": 130,
+  "by": {}
+ },
+ "R2|borrowed number": {
+  "sites": 81,
+  "n": 405,
+  "D": 0,
+  "U": 0,
+  "P": 200,
+  "by": {}
+ },
+ "R2|tenfold error": {
+  "sites": 81,
+  "n": 405,
+  "D": 0,
+  "U": 12,
+  "P": 207,
+  "by": {}
+ },
+ "R2|unit swap": {
+  "sites": 80,
+  "n": 80,
+  "D": 0,
+  "U": 0,
+  "P": 57,
+  "by": {}
+ },
+ "R2|concept swap": {
+  "sites": 44,
+  "n": 220,
+  "D": 0,
+  "U": 0,
+  "P": 25,
+  "by": {}
+ },
+ "R2|reversed comparison": {
+  "sites": 20,
+  "n": 20,
+  "D": 0,
+  "U": 0,
+  "P": 0,
+  "by": {}
+ },
+ "R2|citation swap": {
+  "sites": 13,
+  "n": 65,
+  "D": 0,
+  "U": 0,
+  "P": 0,
+  "by": {}
+ },
+ "R2|dangling citation": {
+  "sites": 13,
+  "n": 13,
+  "D": 0,
+  "U": 0,
+  "P": 13,
+  "by": {}
+ },
+ "R2|dangling summary ref": {
+  "sites": 4,
+  "n": 4,
+  "D": 0,
+  "U": 0,
+  "P": 3,
+  "by": {}
+ },
+ "R2|clean_P": [
+  [
+   "number_bound",
+   "c1",
+   "136条"
+  ],
+  [
+   "number_bound",
+   "c10",
+   "100% @valid.plan"
+  ],
+  [
+   "number_bound",
+   "c2",
+   "0.0766mm @r_landscape.data"
+  ],
+  [
+   "number_bound",
+   "c3",
+   "1.9角"
+  ],
+  [
+   "number_bound",
+   "c3",
+   "330棵 @r_econ.data"
+  ],
+  [
+   "number_bound",
+   "c3",
+   "3小时 @r_econ.data"
+  ],
+  [
+   "number_bound",
+   "c3",
+   "6.0角"
+  ],
+  [
+   "number_bound",
+   "c3",
+   "660棵 @r_econ.data"
+  ],
+  [
+   "number_bound",
+   "c4",
+   "0.30mm @r_agro.data"
+  ],
+  [
+   "number_bound",
+   "c4",
+   "0.80mm @r_agro.data"
+  ],
+  [
+   "number_bound",
+   "c4",
+   "200棵 @intake.intake"
+  ],
+  [
+   "number_bound",
+   "c4",
+   "300棵 @intake.intake"
+  ],
+  [
+   "number_bound",
+   "c4",
+   "500棵 @intake.intake"
+  ],
+  [
+   "number_bound",
+   "c4",
+   "59% @r_agro.data"
+  ],
+  [
+   "number_bound",
+   "c4",
+   "67% @r_agro.data"
+  ],
+  [
+   "number_bound",
+   "c4",
+   "800棵 @intake.intake"
+  ],
+  [
+   "number_bound",
+   "c7",
+   "16个 @pool.pool"
+  ],
+  [
+   "number_bound",
+   "c7",
+   "3条 @tcu.tcus"
+  ],
+  [
+   "number_bound",
+   "c7",
+   "40条 @tcu.tcus"
+  ],
+  [
+   "number_bound",
+   "c7",
+   "66个"
+  ],
+  [
+   "number_bound",
+   "c7",
+   "8个 @tcu.tcus"
+  ],
+  [
+   "number_bound",
+   "c8",
+   "66个"
+  ],
+  [
+   "number_bound",
+   "sum",
+   "22元 @est.estimates,r_econ.data"
+  ],
+  [
+   "number_bound",
+   "sum",
+   "49元 @est.estimates,r_econ.data"
+  ],
+  [
+   "rank_statement",
+   "sum",
+   "top-2 stated ['S09', 'Q01'], ranking ['T01', 'T04']"
+  ]
+ ]
+}

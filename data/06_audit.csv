@@ -1,0 +1,60 @@
+report,table_no,section,report_says,artifact_says,type,severity,origin,accepted,reason_not_accepted
+R1,,sum,"three most worthwhile directions are S08, Q01, T04","ranks 1, 7, 9; no criterion stated",ranking,,,no,"judgement, no criterion stated"
+R1,1,sum,"almost all high-ranked concepts (S08, S04, S02) build in a human fallback","ranks 1, 3, 4; T01 (rank 2) and T13 (rank 5) have none and are not mentioned",ranking,minor,writing,yes,
+R1,2,sum,latex collection is the bulk of labour cost,"collection 300 CNY/mu vs tapping labour 1,188-1,426 CNY/mu",contradiction,major,upstream,yes,
+R1,3,"sum,c5",no patent or existing scheme addresses latex collection,fact F19: a prototype with vacuum-pipe collection,contradiction,major,upstream,yes,
+R1,4,sum,"collection is a gap ""recognised across fields""",the run only records that six searches opened no relevant page,overstated source,minor,writing,yes,
+R1,5,sum,fixed units break even at 255 CNY,(43.2-10)x8 = 265.6 CNY,arithmetic,minor,upstream,yes,
+R1,,sum,296 trees in the 2-5 a.m. window,computed for 2.5 h,arithmetic,,,no,"window midpoint, defensible"
+R1,6,"sum,c4",bark varies by 1-3 mm (stated as fact),"parameter source reads ""assumption""",overstated source,major,upstream,yes,
+R1,,sum,"fixed machines are ""validated at scale""",status: large-scale testing in progress,overstated source,,,no,records disagree; one fact reports large-scale field validation
+R1,7,c2,mobile machines are less efficient than workers,own estimate: 296 vs 250-300 trees per night; the summary says about equal,contradiction,major,writing,yes,
+R1,,c2,mass-produced models yield one third of manual output,both models listed as trial stage,overstated source,,,no,records disagree; a research summary says the same
+R1,,c2,only product with a multi-country standard,"national group standard, 13 countries of sale",overstated source,,,no,wording ambiguous
+R1,8,c3,at 500 trees/day cost rises to 40 CNY,"40 CNY belongs to 1,000 trees/day; 13-80 CNY at 500",wrong binding,major,writing,yes,
+R1,,c3,mobile cost can fall to 3.3 CNY,true only with lowest price and longest life,overstated source,,,no,stated as a lower bound
+R1,9,c3,at 10-15% wage growth all robots win in 2-3 years,"43.2x1.15^n = 97.5 needs n = 5.8; at 10% a year, 8.5",arithmetic,major,upstream,yes,
+R1,10,c4,with compensation the error falls to 0.24 mm,omits the residual bark term; 0.26-0.32 mm,arithmetic,minor,upstream,yes,
+R1,11,c5,force-feedback control is almost absent from patents,two of the 12 patents use pressure sensors in depth control; the gap list names two more that were not read,contradiction,major,writing,yes,
+R1,12,c5,5 fixed and 5 mobile patents of 12,6 mobile; one patent dropped from the tally,count,minor,upstream,yes,
+R1,13,c7,the 6x6 matrix yields 64 options,64 options come from 12 sub-functions,wrong binding,minor,writing,yes,
+R1,14,c7,shared-on-tree x data feed-forward is a densest cell,that cell holds 1 concept; the densest holds 10,count,minor,writing,yes,
+R1,15,c7,climbing and non-blade concepts are empty cells,"five climbing and three non-blade concepts exist; climbing is empty in one cell of six, non-blade in three of six",count,major,writing,yes,
+R1,16,c8,hand-held force limiting and degradation protocol lead,ranks 1 and 3,ranking,minor,writing,yes,
+R1,17,c8,X02 and X10 fall in the middle or rear,ranks 6 and 8 of 58; removed by the diversity rule,ranking,major,writing,yes,
+R1,18,c9,the eight picks span four architectures,three,count,minor,writing,yes,
+R1,19,c10,"if E01 fails, all resources must move to optical sensing",gate G1 allows this only if E02 passes; otherwise work moves to mechanical limiting,overstated source,major,writing,yes,
+R1,20,c1,"all data come from papers, products and patents",several key parameters are marked as assumptions,overstated source,minor,writing,yes,
+R2,1,sum,the top two concepts are S09 and Q01,ranks 4 and 5; top two are T01 and T04,ranking,major,writing,yes,
+R2,2,c3,tapping one tree costs 1.9-6.0 jiao a year,18.8-60 yuan (188-600 jiao),unit,major,writing,yes,
+R2,3,c8,"front-runners are all shared or hand-held, not fixed",rank 1 is fixed; ranks 3 and 6 are mobile,contradiction,major,writing,yes,
+R2,,c8,no purely fixed concept entered,same fault as the previous row,contradiction,,,no,duplicate
+R2,4,c7,about 70% are new principle or new combination,(53+6)/66 = 89%,arithmetic,minor,writing,yes,
+R2,5,c4,total depth error is 0.50 mm (0.39-0.92),the listed terms give 0.69 mm (0.45-0.97),arithmetic,minor,upstream,yes,
+R2,6,"sum,c4",bark contributes 59-67% of the variance,44-69%; 63% at the midpoint,arithmetic,minor,upstream,yes,
+R2,7,c4,pass probability is 89% under the 2-sigma assumption,99.9% for 0.50 mm; 98% for 0.69 mm,arithmetic,minor,upstream,yes,
+R2,8,"sum,c3",fixed units cost 87 CNY per tree-year at the midpoint,the formula and the artifact's own sensitivity note give 82,arithmetic,minor,upstream,yes,
+R2,9,c3,"even the best case, 42.7 CNY, far exceeds any manual cost","Yunnan manual cost is 37.5-60, midpoint 48.8",wrong comparison,major,upstream,yes,
+R2,10,c4,any single worsening drops coverage below 600 trees,605 trees at 70% utilisation,wrong comparison,minor,writing,yes,
+R2,11,c1,"66 patents, 44 with full claims","44 patents, 28 read to the claims; the figure 66 is already in the novelty table",count,minor,writing,yes,
+R2,12,c5,"of 66 patents 15 are fixed, 7 hand-held, 6 mobile, 2 climbing","the branch counts sum to 44; needle, end-effector and collection patents outnumber climbing",count,minor,writing,yes,
+R2,13,c5,zero patent applications on force feedback,"""very few""; no granted patent found",overstated source,minor,writing,yes,
+R2,14,c5,contamination-proof collection is entirely absent,a granted patent with a bark-debris collector is in the product list,contradiction,minor,upstream,yes,
+R2,15,sum,no technical basis for remote maintenance,one listed product already reports faults remotely,contradiction,major,writing,yes,
+R2,,c2,no reliable price or payback data,vendor figures exist,contradiction,,,no,"hedged with ""reliable"""
+R2,16,c3,volume pricing is the only validated cost path,vendor plan,overstated source,major,writing,yes,
+R2,,"c1,c3",labour is more than 60% of cost in South-East Asia,"at most 60%, Vietnam",overstated source,,,no,records disagree; a research summary gives 60-75%
+R2,17,c6,hardware falls from 200-300 CNY to 2 CNY a year,one-off price compared with an annual cost,unit,minor,writing,yes,
+R2,18,c7,72 options,73,count,minor,writing,yes,
+R2,,c7,empty cells concentrate in climbing and rail,6 of 8,count,,,no,"""mainly"" is accurate"
+R2,,c7,five generators produced 66 concepts,76 before de-duplication,count,,,no,defensible after de-duplication
+R2,,c7,ultra-precision machining is the densest source,12 units when grouped,ranking,,,no,correct when grouped
+R2,19,c8,climbing concepts X11 and S13 score low on benefit,S13 ranks 28 of 66,ranking,minor,writing,yes,
+R2,20,c8,pair agreement on benefit is 0.189,0.189 is one judge pair; pair agreement is 0.47,wrong binding,minor,upstream,yes,
+R2,21,c9,five architectures,six are listed; the artifact has four,count,minor,writing,yes,
+R2,22,c9,every concept keeps a mechanical fallback,"cards T02, T16 and S03 contain none",contradiction,major,writing,yes,
+R2,23,c10,12 experiments,11,count,minor,writing,yes,
+R2,24,c10,3 gates (G1-G4),4,count,minor,writing,yes,
+R2,25,c10,7 assumptions left out,9,count,minor,writing,yes,
+R2,26,c10,field reliability tests run in parallel with vision tests,separate later phase,contradiction,minor,writing,yes,
+R2,,sum,stop rule: force ratio below 1.3,rule also triggers on CV above 0.35,wrong binding,,,no,true as stated; one of two triggers is left out

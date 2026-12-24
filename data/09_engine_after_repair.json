@@ -1,0 +1,43 @@
+{
+ "note": "Injection of the same faults into R1 and R2 after the engine was repaired (Section 5.6). Detected / injected.",
+ "invented number": [
+  84,
+  200
+ ],
+ "forbidden phrase": [
+  116,
+  116
+ ],
+ "number multiplied by ten": [
+  46,
+  590
+ ],
+ "unit replaced": [
+  0,
+  117
+ ],
+ "number borrowed from another passage": [
+  0,
+  590
+ ],
+ "comparison reversed": [
+  0,
+  28
+ ],
+ "two concepts exchanged": [
+  0,
+  345
+ ],
+ "citation replaced by another valid one": [
+  0,
+  70
+ ],
+ "alarms on the two original reports": 0,
+ "estimate re-execution gate": {
+  "R0": "pass",
+  "T1": "fail",
+  "T2": "fail",
+  "R1": "fail",
+  "R2": "fail"
+ }
+}
