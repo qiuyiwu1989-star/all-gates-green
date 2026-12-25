@@ -1,6 +1,6 @@
 # All Gates Green: data and gate code
 
-Companion material for Yiwu Qiu, *All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation* (2026).
+Companion material for Yiwu Qiu, *All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation* (2026), [arXiv:2612.40769](https://arxiv.org/abs/2612.40769).
 
 The paper studies a 36-step LLM engine that turns a short brief into a product-innovation report. Automated checks, called gates, guard each step. Two finished reports had passed every blocking gate that ran and still contained 46 errors by the engine's own records.
 
